@@ -6,7 +6,7 @@
 
 ![alt text](image.png)
 
-## 📌 Project Overview
+## 📌 Project Overview 
 
 This project simulates the role of a data analyst at a mid-size retail chain. The objective is to identify which products, regions, and time periods drive revenue and where underperformance exists to support data-driven decision making.
 
